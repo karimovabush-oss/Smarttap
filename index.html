@@ -4,11 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0d0c">
-  <title>SMART TAP — Ваш бизнес. В одном касании.</title>
-  <meta name="description" content="SMART TAP — премиальная цифровая визитка бизнеса по NFC и QR. Все контакты, соцсети, телефоны и филиалы на одной персональной странице.">
-  <meta property="og:title" content="SMART TAP — Ваш бизнес. В одном касании.">
-  <meta property="og:description" content="Одна цифровая страница для всех контактов вашего бизнеса. NFC, QR, филиалы и фирменный дизайн.">
+  <title>SMART TAP — Разработка сайтов, e-commerce и цифровых решений в Ташкенте</title>
+  <meta name="description" content="SMART TAP — цифровая студия из Ташкента. Разрабатываем индивидуальные сайты, интернет-магазины, каталоги, Telegram-боты, Mini Apps и интеграции для ювелирных брендов, скупок золота, розницы и сервисных компаний.">
+  <meta property="og:title" content="SMART TAP — Цифровые решения для бизнеса">
+  <meta property="og:description" content="Сайты, интернет-магазины, каталоги, Telegram-боты и автоматизация. Индивидуальный подход к каждой нише. Ташкент, Узбекистан.">
   <meta property="og:type" content="website">
+  <meta name="author" content="SMART TAP">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://smarttap.uz/">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
     :root{
@@ -126,8 +129,9 @@
     .dash-stat{padding:12px;border-radius:12px;background:#1a211c;border:1px solid #303a33}
     .dash-stat strong{display:block;color:var(--lime);font:800 17px Manrope}.dash-stat small{display:block;color:#829087;font-size:9px;margin-top:2px}
     .audience-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
-    .audience{border:1px solid var(--line);background:#141915;border-radius:16px;padding:20px}
-    .audience span{display:block;font-size:21px;margin-bottom:12px}.audience strong{font-size:13px}
+    .audience{border:1px solid var(--line);background:#141915;border-radius:16px;padding:20px;min-height:180px}
+.audience span{display:block;font-size:21px;margin-bottom:12px}.audience strong{display:block;font-size:13px;line-height:1.5}
+.audience small{display:block;color:var(--muted);font-size:11px;line-height:1.65;margin-top:8px}
     .plans{background:linear-gradient(180deg,#0d110e,#111612)}
     .plans-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px}
     .plan{border:1px solid #303a33;border-radius:22px;padding:28px;background:#151b17;display:flex;flex-direction:column;min-height:360px}
@@ -156,7 +160,7 @@
 
     .projects-section{background:linear-gradient(180deg,#0b0e0c,#111713);border-block:1px solid #202a23}
     .projects-top{display:flex;align-items:end;justify-content:space-between;gap:25px}
-    .projects-preview-list{display:grid;gap:28px;margin-top:42px}
+    .projects-preview-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:42px}
     .project-preview{border:1px solid #334036;border-radius:23px;background:linear-gradient(145deg,#171e19,#101512);padding:17px;overflow:hidden;box-shadow:0 18px 50px #0003}
     .project-preview-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:3px 4px 16px}
     .project-title-group{display:flex;align-items:center;gap:14px;min-width:0}
@@ -170,10 +174,18 @@
     .browser-dots{display:flex;gap:5px}.browser-dots i{width:7px;height:7px;background:#718071;border-radius:50%}
     .browser-address{flex:1;min-width:0;text-align:center;font-size:10px;color:#aab5ac;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .browser-state{font-size:8px;color:#c6ff65;font-weight:800;letter-spacing:1px}
-    .project-browser iframe{display:block;width:100%;height:720px;border:0;background:#fff}
+    .project-browser iframe{display:block;width:100%;height:440px;border:0;background:#fff}
     .preview-note{color:#87938a;font-size:11px;margin:17px 3px 0}
     
-    .contact-section{background:#101512;border-top:1px solid #263229}
+    .founder-section{background:linear-gradient(180deg,#101512,#0b0e0c);border-block:1px solid #202a23}
+.founder-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:55px;align-items:center}
+.founder-card{min-height:370px;border:1px solid #3c4b3d;border-radius:24px;padding:30px;background:radial-gradient(ellipse at 82% 5%,#c6ff6520,transparent 46%),linear-gradient(145deg,#19241b,#111713);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.founder-monogram{width:104px;height:104px;border-radius:30px;border:1px solid #c6ff6545;background:linear-gradient(145deg,#263d2a,#101512);display:grid;place-items:center;color:var(--lime);font:800 35px Manrope;letter-spacing:-2px;box-shadow:0 18px 45px #0005;margin-bottom:28px}
+.founder-card h2{font:800 30px/1.12 Manrope;letter-spacing:-1.2px;margin:12px 0 6px}.founder-card p{color:var(--muted);font-size:13px;margin:0}
+.founder-link{display:inline-flex;gap:10px;align-items:center;color:var(--lime);font-size:12px;font-weight:800;margin-top:26px}
+.founder-copy p{max-width:700px;color:var(--muted);font-size:14px;line-height:1.85;margin:0 0 15px}
+.founder-tags{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}.founder-tags span{border:1px solid #3a493a;border-radius:30px;padding:8px 12px;color:#d5dfd2;font-size:10px;font-weight:700}
+.contact-section{background:#101512;border-top:1px solid #263229}
     .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px;align-items:stretch;margin-top:36px}
     .contact-card{border:1px solid #354239;border-radius:22px;padding:29px;background:linear-gradient(145deg,#19211b,#121714)}
     .contact-card.primary-contact{background:radial-gradient(ellipse at 85% 10%,#c6ff651f,transparent 45%),linear-gradient(145deg,#1d2c20,#141a16);border-color:#5c7846}
@@ -196,8 +208,8 @@
       .nav-links{gap:16px}.hero-grid{gap:24px}.showcase-grid{gap:35px}.audience-grid{grid-template-columns:repeat(2,1fr)}
       h1{font-size:clamp(48px,7vw,72px)}
     }
-    @media(max-width:980px){.projects-preview-list{gap:20px}.projects-top{display:block}.contact-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:740px){.projects-preview-list{gap:16px}.project-preview{padding:10px}.project-preview-head{align-items:flex-start}.project-browser iframe{height:660px}.preview-open{font-size:0;padding:8px 10px}.preview-open:first-letter{font-size:11px}.contact-grid{grid-template-columns:1fr}.contact-card{padding:24px}}
+    @media(max-width:980px){.projects-preview-list{gap:16px}.projects-top{display:block}.contact-grid{grid-template-columns:1fr 1fr}.founder-grid{gap:30px}}
+    @media(max-width:740px){.projects-preview-list{grid-template-columns:1fr;gap:16px}.project-preview{padding:10px}.project-preview-head{align-items:flex-start}.project-browser iframe{height:400px}.preview-open{font-size:0;padding:8px 10px}.preview-open:first-letter{font-size:11px}.contact-grid{grid-template-columns:1fr}.contact-card{padding:24px}.founder-grid{grid-template-columns:1fr;gap:30px}.founder-card{min-height:310px}}
     @media(max-width:740px){
       .container{width:min(100% - 32px,var(--max))}.section{padding:78px 0}
       .nav{height:auto;min-height:70px;flex-wrap:wrap;padding:16px 0}.nav-links{order:3;width:100%;overflow:auto;padding:3px 0 5px;gap:22px;white-space:nowrap;font-size:12px}
@@ -215,67 +227,29 @@
     }
     @media(max-width:390px){.container{width:calc(100% - 26px)}.brand{font-size:18px}.nav-actions .btn{padding:10px 12px}.visual-stage{min-height:400px}.float-qr{right:-4px}.float-nfc{left:-3px}.profile-card{padding:20px 17px}.audience{padding:16px}}
   </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","@id":"https://smarttap.uz/#organization","name":"SMART TAP","url":"https://smarttap.uz/","description":"Цифровая студия из Ташкента: индивидуальные сайты, интернет-магазины, каталоги, Telegram-боты, Mini Apps, QR/NFC-решения и интеграции для бизнеса.","founder":{"@type":"Person","name":"Каримов Иззатулло","alternateName":"Karimov Izzatullo","url":"https://smarttap.uz/founder/"},"areaServed":{"@type":"Country","name":"Uzbekistan"},"telephone":"+998941123433","sameAs":["https://t.me/SmartTap_uz"]}
+</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="#" aria-label="SMART TAP — главная"><span>SMART</span><span>TAP</span></a>
-      <nav class="nav-links" aria-label="Главная навигация">
-        <a href="#features">Услуги</a>
-        <a href="#plans">Тарифы</a>
-        <a href="#how">Как это работает</a>
-        <a href="#projects">Портфолио</a>
-        <a href="#business">Управление</a>
-        <a href="#contacts">Контакты</a>
-        <a href="#faq">Вопросы</a>
-      </nav>
-      <div class="nav-actions">
-        <label class="language-wrap" aria-label="Выбор языка"><select class="language-select" id="siteLanguage" aria-label="Language"><option value="ru">RU</option><option value="en">EN</option><option value="uz">UZ</option></select></label>
-        <a class="nav-admin" href="/admin">Админ-панель</a>
-        <a class="btn btn-small" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Написать нам <span class="arrow">↗</span></a>
-      </div>
-    </div>
-  </header>
+  <header class="site-header"><div class="container nav">
+<a class="brand" href="/" aria-label="SMART TAP — главная"><span>SMART</span><span>TAP</span></a>
+<nav class="nav-links" aria-label="Главная навигация"><a href="#features">Услуги</a><a href="#plans">Форматы</a><a href="#solutions">Отрасли</a><a href="#projects">Портфолио</a><a href="#founder">Основатель</a><a href="#contacts">Контакты</a></nav>
+<div class="nav-actions"><label class="language-wrap" aria-label="Выбор языка"><select class="language-select" id="siteLanguage" aria-label="Language"><option value="ru">RU</option><option value="en">EN</option><option value="uz">UZ</option></select></label><a class="nav-admin" href="/admin">Админ-панель</a><a class="btn btn-small" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Обсудить проект <span class="arrow">↗</span></a></div>
+</div></header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="section-kicker">NFC · QR · DIGITAL BUSINESS CARD</div>
-          <h1>Ваш бизнес.<br><span class="line2">В одном касании.</span></h1>
-          <p class="hero-lead">Не заставляйте клиентов искать ваш номер, адрес или Instagram. Соберите всё важное о компании на одной красивой цифровой странице.</p>
-          <div class="hero-actions">
-            <a class="btn" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Создать страницу <span class="arrow">↗</span></a>
-            <a class="btn btn-outline" href="#demo">Посмотреть пример <span class="arrow">↓</span></a>
-          </div>
-          <div class="hero-points">
-            <span><i class="check">✓</i> Без приложения</span>
-            <span><i class="check">✓</i> NFC и QR-код</span>
-            <span><i class="check">✓</i> Ваш стиль и логотип</span>
-          </div>
-        </div>
-
-        <div class="visual-stage" id="demo" aria-label="Пример цифровой визитки SMART TAP">
-          <div class="visual-glow"></div><div class="orbit"></div>
-          <div class="device">
-            <div class="device-top"><div class="device-camera"></div></div>
-            <div class="profile-card">
-              <div class="profile-top"><span>Digital profile</span><span>ST / 001</span></div>
-              <div class="profile-logo">N</div>
-              <h3>North Studio</h3>
-              <p class="subtitle">Ваш бренд. Ваш стиль. Все контакты.</p>
-              <div class="profile-link primary"><span class="profile-icon">☎</span><span>Позвонить</span><span style="margin-left:auto">↗</span></div>
-              <div class="profile-link"><span class="profile-icon">◎</span><span>Instagram</span><span style="margin-left:auto">↗</span></div>
-              <div class="profile-link"><span class="profile-icon">➤</span><span>Написать в Telegram</span><span style="margin-left:auto">↗</span></div>
-              <div class="profile-link"><span class="profile-icon">⌖</span><span>Как добраться</span><span style="margin-left:auto">↗</span></div>
-              <div class="profile-foot">POWERED BY SMART TAP</div>
-            </div>
-          </div>
-          <div class="floating float-qr"><div class="qr-mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><strong>QR готов</strong><small>Откройте камерой</small></div>
-          <div class="floating float-nfc"><div class="nfc-icon">)))</div><div><strong>Одно касание</strong><small>NFC-карта или подставка</small></div></div>
-        </div>
-      </div>
-    </section>
+    <section class="hero"><div class="container hero-grid"><div class="hero-copy">
+<div class="section-kicker">DIGITAL PRODUCTS · WEB DEVELOPMENT · AUTOMATION</div><h1>Создаём цифровые<br><span class="line2">решения для бизнеса.</span></h1>
+<p class="hero-lead">SMART TAP проектирует и запускает сайты, интернет-магазины, каталоги, Telegram-боты и Mini Apps. Для каждой ниши — собственная структура, визуальный стиль и функциональность, а не один шаблон в разных цветах.</p>
+<div class="hero-actions"><a class="btn" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Обсудить проект <span class="arrow">↗</span></a><a class="btn btn-outline" href="#projects">Смотреть проекты <span class="arrow">↓</span></a></div>
+<div class="hero-points"><span><i class="check">✓</i> Дизайн под нишу</span><span><i class="check">✓</i> От идеи до запуска</span><span><i class="check">✓</i> Ташкент · Узбекистан</span></div>
+</div><div class="visual-stage" id="demo" aria-label="Пример цифрового решения SMART TAP"><div class="visual-glow"></div><div class="orbit"></div>
+<div class="device"><div class="device-top"><div class="device-camera"></div></div><div class="profile-card"><div class="profile-top"><span>Digital product</span><span>ST / 001</span></div><div class="profile-logo">ST</div><h3>North Studio</h3><p class="subtitle">Сайт · каталог · заявки · контакты</p>
+<div class="profile-link primary"><span class="profile-icon">▦</span><span>Каталог продуктов</span><span style="margin-left:auto">↗</span></div><div class="profile-link"><span class="profile-icon">🛍</span><span>Оформить заказ</span><span style="margin-left:auto">↗</span></div><div class="profile-link"><span class="profile-icon">➤</span><span>Telegram</span><span style="margin-left:auto">↗</span></div><div class="profile-link"><span class="profile-icon">⌖</span><span>Филиалы и контакты</span><span style="margin-left:auto">↗</span></div><div class="profile-foot">POWERED BY SMART TAP</div></div></div>
+<div class="floating float-qr"><div class="qr-mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><strong>Готово к запуску</strong><small>Сайт · QR · интеграции</small></div>
+<div class="floating float-nfc"><div class="nfc-icon">)))</div><div><strong>Своя логика</strong><small>Под задачи бизнеса</small></div></div>
+</div></div></section>
 
     <section class="trust-strip">
       <div class="container trust-inner">
@@ -287,174 +261,111 @@
       </div>
     </section>
 
-<section class="section plans" id="plans">
-      <div class="container">
-        <div class="section-kicker">Выберите формат</div>
-        <h2 class="section-title">Решение под ваш <span class="accent">бизнес.</span></h2>
-        <p class="section-copy">Подберём конфигурацию по количеству филиалов, каналам связи и требованиям к оформлению.</p>
-        <div class="plans-grid">
-          <article class="plan"><div class="plan-tag">01 / Start</div><h3>Старт</h3><p>Для одного бренда, которому нужна аккуратная цифровая визитка.</p><ul><li>Персональная страница</li><li>Логотип и фирменный цвет</li><li>Телефоны и социальные сети</li><li>QR-код страницы</li></ul><a class="btn btn-outline" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Обсудить вариант</a></article>
-          <article class="plan featured"><div class="plan-tag">02 / Business</div><h3>Бизнес</h3><p>Для компаний с несколькими точками и разными каналами связи.</p><ul><li>Всё из «Старта»</li><li>Несколько филиалов</li><li>Адреса, график и карты</li><li>Несколько номеров телефонов</li></ul><a class="btn" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Подобрать решение <span class="arrow">↗</span></a></article>
-          <article class="plan"><div class="plan-tag">03 / White Label</div><h3>White Label</h3><p>Для брендов, которым нужна страница без фирменной отметки SMART TAP.</p><ul><li>Отдельное оформление</li><li>Скрытие брендинга SMART TAP</li><li>Фирменная цветовая палитра</li><li>Страница в стиле вашего бренда</li></ul><a class="btn btn-outline" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Обсудить White Label</a></article>
-        </div>
-        <p style="color:#738078;font-size:11px;margin:18px 0 0">Стоимость зависит от выбранного формата и количества филиалов. Уточняйте условия при обращении.</p>
-      </div>
-    </section>
+<section class="section" id="features"><div class="container">
+<div class="section-kicker">Что мы создаём</div><h2 class="section-title">Не перекрашиваем шаблоны.<br><span class="accent">Проектируем под бизнес.</span></h2>
+<p class="section-copy">Сначала разбираемся в продукте, клиентах и процессе продаж. Затем создаём сайт и инструменты, которые решают конкретные задачи компании.</p>
+<div class="benefits-grid">
+<article class="benefit"><div class="benefit-icon">✳</div><h3>Сайты с индивидуальным дизайном</h3><p>Лендинги и корпоративные сайты с собственной структурой, визуальным языком, анимацией и логикой под конкретный бренд.</p></article>
+<article class="benefit"><div class="benefit-icon">▦</div><h3>Каталоги и интернет-магазины</h3><p>Карточки товаров, категории, фильтры, корзина, заявки, доставка и удобное управление каталогом.</p></article>
+<article class="benefit"><div class="benefit-icon">◇</div><h3>Ювелирные магазины</h3><p>Премиальные витрины украшений, характеристики изделий, коллекции, консультации и онлайн-заказы.</p></article>
+<article class="benefit"><div class="benefit-icon">◈</div><h3>Скупки золота</h3><p>Сайты с филиалами, формами оценки, калькуляторами и отображением актуальных закупочных курсов при подключении источника данных.</p></article>
+<article class="benefit"><div class="benefit-icon">➤</div><h3>Telegram-боты и Mini Apps</h3><p>Приём заказов, запись, личные кабинеты, программы лояльности, уведомления и внутренние панели.</p></article>
+<article class="benefit"><div class="benefit-icon">⌘</div><h3>Автоматизация и интеграции</h3><p>Связь сайта с POS, CRM, оплатой и другими системами через доступные API и поддерживаемые интеграции.</p></article>
+<article class="benefit"><div class="benefit-icon">)))</div><h3>QR, NFC и digital-профили</h3><p>Цифровые страницы брендов, QR-коды и NFC-носители, которые помогают клиенту быстро связаться с компанией.</p></article>
+</div></div></section>
 
-<section class="section" id="features">
-      <div class="container">
-        <div class="section-kicker">Больше, чем электронная визитка</div>
-        <h2 class="section-title">Всё необходимое.<br><span class="accent">Ничего лишнего.</span></h2>
-        <p class="section-copy">Страница выглядит как продолжение вашего бренда и помогает клиенту сразу сделать следующий шаг.</p>
-        <div class="benefits-grid">
-          <article class="benefit"><div class="benefit-icon">✳</div><h3>Фирменный дизайн</h3><p>Ваш логотип, акцентные цвета и аккуратная подача — страница в стиле вашего бизнеса.</p></article>
-          <article class="benefit"><div class="benefit-icon">⌁</div><h3>Все способы связи</h3><p>Телефоны, WhatsApp, Telegram, Instagram, сайт и другие важные ссылки в одном месте.</p></article>
-          <article class="benefit"><div class="benefit-icon">⌖</div><h3>Несколько филиалов</h3><p>Добавьте адреса, график, карту и телефон каждой точки — клиент выберет нужную.</p></article>
-          <article class="benefit"><div class="benefit-icon">▦</div><h3>QR-код для бренда</h3><p>Отдельный QR ведёт на вашу страницу. Его можно разместить на упаковке, витрине или визитке.</p></article>
-          <article class="benefit"><div class="benefit-icon">)))</div><h3>NFC в одно касание</h3><p>Используйте NFC-карту или подставку: касание открывает ту же цифровую страницу.</p></article>
-          <article class="benefit"><div class="benefit-icon">◈</div><h3>Один адрес навсегда</h3><p>Ссылка остаётся прежней, даже когда вы обновляете контакты и информацию о компании.</p></article>
-        </div>
-      </div>
-    </section>
+<section class="section" id="solutions"><div class="container">
+<div class="section-kicker">Отраслевые решения</div><h2 class="section-title">Понимаем специфику<br><span class="accent">разных бизнесов.</span></h2>
+<p class="section-copy">Сценарий сайта для ювелирного бренда отличается от сайта скупки золота или цветочного магазина. Мы учитываем это с самого начала.</p>
+<div class="audience-grid">
+<div class="audience"><span>💎</span><strong>Ювелирные магазины и бренды</strong><small>Коллекции, карточки украшений, консультации и онлайн-заказы.</small></div>
+<div class="audience"><span>◈</span><strong>Скупки золота и оценка</strong><small>Курсы, калькуляторы, филиалы, заявки и быстрый контакт.</small></div>
+<div class="audience"><span>▦</span><strong>Магазины и сети</strong><small>Каталоги товаров, несколько филиалов и единая система заказов.</small></div>
+<div class="audience"><span>✿</span><strong>Цветы, подарки и кондитерские</strong><small>Визуальные каталоги, наборы, персонализация и доставка.</small></div>
+</div></div></section>
 
-<section class="section how" id="how">
-      <div class="container">
-        <div class="section-kicker">Просто для вас. Удобно клиенту.</div>
-        <h2 class="section-title">Три шага — и вы <span class="accent">на связи.</span></h2>
-        <p class="section-copy">Клиенту не нужно устанавливать приложение, запоминать номер или искать нужную страницу в социальных сетях.</p>
-        <div class="how-grid">
-          <article class="step"><div class="step-num">01 / TAP</div><div class="step-icon">)))</div><h3>Коснитесь</h3><p>Клиент прикладывает смартфон к вашей NFC-карте или подставке.</p></article>
-          <article class="step"><div class="step-num">02 / OPEN</div><div class="step-icon">▦</div><h3>Откройте страницу</h3><p>Можно также отсканировать QR-код камерой телефона — без установки приложения.</p></article>
-          <article class="step"><div class="step-num">03 / CONNECT</div><div class="step-icon">↗</div><h3>Выберите действие</h3><p>Позвонить, написать, открыть Instagram, сайт или маршрут до филиала — одним нажатием.</p></article>
-        </div>
-      </div>
-    </section>
+<section class="section how" id="how"><div class="container">
+<div class="section-kicker">От задачи до работающего продукта</div><h2 class="section-title">Три этапа.<br><span class="accent">Один продуманный результат.</span></h2>
+<p class="section-copy">Не начинаем с выбора готового шаблона. Сначала понимаем, как устроен ваш бизнес и что должен делать цифровой продукт.</p>
+<div class="how-grid">
+<article class="step"><div class="step-num">01 / DISCOVER</div><div class="step-icon">⌕</div><h3>Погружаемся в задачу</h3><p>Изучаем нишу, продукт, аудиторию, конкурентов и путь клиента от первого интереса до покупки.</p></article>
+<article class="step"><div class="step-num">02 / DESIGN</div><div class="step-icon">✳</div><h3>Проектируем решение</h3><p>Определяем структуру, уникальный визуальный стиль, функции и нужные интеграции.</p></article>
+<article class="step"><div class="step-num">03 / BUILD</div><div class="step-icon">↗</div><h3>Разрабатываем и запускаем</h3><p>Собираем продукт, проверяем на устройствах, подключаем сервисы и готовим к реальной работе.</p></article>
+</div></div></section>
 
-<section class="section">
-      <div class="container">
-        <div class="section-kicker">Для разных направлений</div>
-        <h2 class="section-title">Подходит вашему <span class="accent">формату.</span></h2>
-        <p class="section-copy">Одна понятная точка контакта для компаний, которым важно оставаться на связи с клиентами.</p>
-        <div class="audience-grid">
-          <div class="audience"><span>✦</span><strong>Магазины и бренды</strong></div>
-          <div class="audience"><span>✧</span><strong>Салоны и студии</strong></div>
-          <div class="audience"><span>⌂</span><strong>Кафе и рестораны</strong></div>
-          <div class="audience"><span>◈</span><strong>Сервисы и компании</strong></div>
-        </div>
-      </div>
-    </section>
+<section class="section projects-section" id="projects"><div class="container">
+<div class="projects-top"><div><div class="section-kicker">Портфолио SMART TAP</div><h2 class="section-title">Разные ниши.<br><span class="accent">Разные цифровые решения.</span></h2><p class="section-copy">В проектах меняются не только цвета: мы адаптируем структуру, подачу и функциональность под конкретный бизнес.</p></div></div>
+<div class="projects-preview-list"><article class="project-preview"><div class="project-preview-head"><div class="project-title-group"><div class="project-mark">FS</div><div><div class="project-index">PROJECT / 01</div><h3>Flora Shop</h3><p>Цветочный магазин · каталог и контакты</p></div></div><a class="preview-open" href="https://flora.smarttap.uz/" target="_blank" rel="noopener">Открыть сайт ↗</a></div><div class="project-browser"><div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">flora.smarttap.uz</span><span class="browser-state">PROJECT</span></div><iframe src="https://flora.smarttap.uz/" title="Flora Shop — сайт цветочного магазина" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe></div></article><article class="project-preview"><div class="project-preview-head"><div class="project-title-group"><div class="project-mark">FF</div><div><div class="project-index">PROJECT / 02</div><h3>Feruza Flowers</h3><p>Цветочный бренд · сайт и контакты</p></div></div><a class="preview-open" href="https://feruza.smarttap.uz/" target="_blank" rel="noopener">Открыть сайт ↗</a></div><div class="project-browser"><div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">feruza.smarttap.uz</span><span class="browser-state">PROJECT</span></div><iframe src="https://feruza.smarttap.uz/" title="Feruza Flowers — сайт цветочного бренда" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe></div></article><article class="project-preview"><div class="project-preview-head"><div class="project-title-group"><div class="project-mark">KD</div><div><div class="project-index">PROJECT / 03</div><h3>Kinderchi.Tash</h3><p>Подарочные наборы Kinder · каталог, цены и персонализация</p></div></div><a class="preview-open" href="https://kinderchi.smarttap.uz/" target="_blank" rel="noopener">Открыть сайт ↗</a></div><div class="project-browser"><div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">kinderchi.smarttap.uz</span><span class="browser-state">PROJECT</span></div><iframe src="https://kinderchi.smarttap.uz/" title="Kinderchi.Tash — каталог подарочных наборов" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe></div></article><article class="project-preview"><div class="project-preview-head"><div class="project-title-group"><div class="project-mark">FD</div><div><div class="project-index">PROJECT / 04</div><h3>Fotimaxon Diamond</h3><p>Ювелирный бренд · премиальный каталог украшений</p></div></div><a class="preview-open" href="https://fotimaxon-diamond.onrender.com/" target="_blank" rel="noopener">Открыть сайт ↗</a></div><div class="project-browser"><div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">fotimaxon-diamond.onrender.com</span><span class="browser-state">PROJECT</span></div><iframe src="https://fotimaxon-diamond.onrender.com/" title="Fotimaxon Diamond — ювелирный сайт" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe></div></article><article class="project-preview"><div class="project-preview-head"><div class="project-title-group"><div class="project-mark">MG</div><div><div class="project-index">PROJECT / 05</div><h3>MISTER GOLD</h3><p>Ювелирная витрина · золото и рассрочка</p></div></div><a class="preview-open" href="https://smarttap.uz/t/mistergold" target="_blank" rel="noopener">Открыть сайт ↗</a></div><div class="project-browser"><div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">smarttap.uz/t/mistergold</span><span class="browser-state">PROJECT</span></div><iframe src="https://smarttap.uz/t/mistergold" title="MISTER GOLD — цифровая витрина бренда" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe></div></article></div><p class="preview-note">Откройте сайт в отдельной вкладке, если встроенный просмотр ограничен настройками самого проекта или браузера.</p>
+</div></section>
 
-<section class="section showcase" id="business">
-      <div class="container showcase-grid">
-        <div class="showcase-copy">
-          <div class="section-kicker">Управление без сложностей</div>
-          <h2 class="section-title">Ваша компания —<br><span class="accent">под контролем.</span></h2>
-          <p class="section-copy">Создавайте страницу бренда в SMART TAP и управляйте её содержимым из одной панели.</p>
-          <div class="showcase-points">
-            <div class="showcase-point"><i class="check">✓</i><div><strong>Добавьте бренд</strong><small>Название, логотип, телефоны, соцсети и описание.</small></div></div>
-            <div class="showcase-point"><i class="check">✓</i><div><strong>Укажите филиалы</strong><small>Адреса, график работы, телефоны и ссылки на карты.</small></div></div>
-            <div class="showcase-point"><i class="check">✓</i><div><strong>Поделитесь ссылкой</strong><small>Используйте одну страницу в QR-коде и NFC.</small></div></div>
-          </div>
-          <div class="hero-actions"><a class="btn btn-outline" href="/admin">Открыть админ-панель <span class="arrow">↗</span></a></div>
-        </div>
-        <div class="dashboard" aria-label="Декоративный пример панели SMART TAP">
-          <div class="dash-head"><div class="dash-brand">SMART<span>TAP</span> / ADMIN</div><div class="dash-live">● Панель управления</div></div>
-          <div class="dash-body">
-            <div class="dash-main"><div class="dash-label">Страница бренда</div><h3>North Studio</h3><p>Цифровая визитка бизнеса</p><div class="dash-url">smarttap.uz/t/north-studio ↗</div></div>
-            <div class="dash-side"><div class="dash-label">Филиалы</div><div class="branch-preview"><span>Главный офис</span><span>● Активен</span></div><div class="branch-preview"><span>Филиал №2</span><span>● Активен</span></div><div class="branch-preview"><span>Филиал №3</span><span>● Активен</span></div></div>
-          </div>
-          <div class="dash-stats"><div class="dash-stat"><strong>01</strong><small>Страница бренда</small></div><div class="dash-stat"><strong>QR</strong><small>Код для печати</small></div><div class="dash-stat"><strong>NFC</strong><small>Одно касание</small></div></div>
-        </div>
-      </div>
-    </section>
+<section class="section showcase" id="business"><div class="container showcase-grid">
+<div class="showcase-copy"><div class="section-kicker">После запуска — тоже рядом</div><h2 class="section-title">Цифровой продукт<br><span class="accent">должен работать.</span></h2>
+<p class="section-copy">Продумываем не только красивый экран. По задаче проекта добавляем управление контентом, обработку заявок, филиалы и связь с нужными сервисами.</p>
+<div class="showcase-points">
+<div class="showcase-point"><i class="check">✓</i><div><strong>Управление содержимым</strong><small>Обновление товаров, фотографий, цен, текстов и контактов через панель управления, если она нужна проекту.</small></div></div>
+<div class="showcase-point"><i class="check">✓</i><div><strong>Заявки и клиентские сценарии</strong><small>Формы, корзина, уведомления, Telegram и другие действия, которые нужны бизнесу.</small></div></div>
+<div class="showcase-point"><i class="check">✓</i><div><strong>Интеграции и развитие</strong><small>Подключение POS, CRM и внешних API при наличии доступа и технической поддержки со стороны сервиса.</small></div></div>
+</div><div class="hero-actions"><a class="btn btn-outline" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Обсудить функциональность <span class="arrow">↗</span></a></div></div>
+<div class="dashboard" aria-label="Пример структуры управления цифровым продуктом">
+<div class="dash-head"><div class="dash-brand">SMART<span>TAP</span> / STUDIO</div><div class="dash-live">● Project workspace</div></div>
+<div class="dash-body"><div class="dash-main"><div class="dash-label">Цифровой продукт</div><h3>Ваш бизнес</h3><p>Сайт · каталог · заказы</p><div class="dash-url">Панель проекта ↗</div></div>
+<div class="dash-side"><div class="dash-label">Модули проекта</div><div class="branch-preview"><span>Каталог товаров</span><span>●</span></div><div class="branch-preview"><span>Заявки и заказы</span><span>●</span></div><div class="branch-preview"><span>Филиалы и контакты</span><span>●</span></div></div></div>
+<div class="dash-stats"><div class="dash-stat"><strong>WEB</strong><small>Сайт и витрина</small></div><div class="dash-stat"><strong>API</strong><small>Интеграции</small></div><div class="dash-stat"><strong>CMS</strong><small>Управление</small></div></div>
+</div></div></section>
 
-<section class="section projects-section" id="projects">
-      <div class="container">
-        <div class="projects-top">
-          <div>
-            <div class="section-kicker">Реальные проекты</div>
-            <h2 class="section-title">Уже создано с <span class="accent">SMART TAP.</span></h2>
-            <p class="section-copy">Посмотрите, как цифровое присутствие может выглядеть для разных направлений бизнеса.</p>
-          </div>
-        </div>
-        <div class="projects-preview-list">
-          <article class="project-preview">
-            <div class="project-preview-head">
-              <div class="project-title-group">
-                <div class="project-mark">FS</div>
-                <div><div class="project-index">PROJECT / 01</div><h3>Flora Shop</h3><p>Цветочный магазин · каталог и контакты</p></div>
-              </div>
-              <a class="preview-open" href="https://flora.smarttap.uz" target="_blank" rel="noopener">Открыть отдельно ↗</a>
-            </div>
-            <div class="project-browser"><div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">flora.smarttap.uz</span><span class="browser-state">LIVE PREVIEW</span></div>
-              <iframe src="https://flora.smarttap.uz/" title="Flora Shop — встроенный просмотр сайта" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe>
-            </div>
-          </article>
-          <article class="project-preview">
-            <div class="project-preview-head">
-              <div class="project-title-group">
-                <div class="project-mark">FF</div>
-                <div><div class="project-index">PROJECT / 02</div><h3>Feruza Flowers</h3><p>Цветочный бренд · контакты и адрес</p></div>
-              </div>
-              <a class="preview-open" href="https://feruza.smarttap.uz" target="_blank" rel="noopener">Открыть отдельно ↗</a>
-            </div>
-            <div class="project-browser"><div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">feruza.smarttap.uz</span><span class="browser-state">LIVE PREVIEW</span></div>
-              <iframe src="https://feruza.smarttap.uz/" title="Feruza Flowers — встроенный просмотр сайта" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe>
-            </div>
-          </article>
-          <article class="project-preview">
-            <div class="project-preview-head">
-              <div class="project-title-group">
-                <div class="project-mark">SM</div>
-                <div><div class="project-index">PROJECT / 03</div><h3>Sladkiy Mir</h3><p>Кондитерский бренд · меню, цены и филиалы</p></div>
-              </div>
-              <a class="preview-open" href="https://smarttap.uz/t/sladkiymir" target="_blank" rel="noopener">Открыть отдельно ↗</a>
-            </div>
-            <div class="project-browser"><div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">smarttap.uz/t/sladkiymir</span><span class="browser-state">LIVE PREVIEW</span></div>
-              <iframe src="https://smarttap.uz/t/sladkiymir" title="Sladkiy Mir — встроенный просмотр страницы" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe>
-            </div>
-          </article>
-        </div>
-        <p class="preview-note">Это живые сайты, встроенные в SMART TAP. Можно прокручивать каждое окно и просматривать страницы здесь, не покидая главную.</p>
-      </div>
-    </section>
+<section class="section plans" id="plans"><div class="container">
+<div class="section-kicker">Форматы сотрудничества</div><h2 class="section-title">Выбираем не шаблон,<br><span class="accent">а нужный результат.</span></h2>
+<p class="section-copy">Объём и функциональность подбираем под задачу. Ниже — основные форматы, которые можно объединять в одном проекте.</p>
+<div class="plans-grid">
+<article class="plan"><div class="plan-tag">01 / WEB</div><h3>Сайт для бизнеса</h3><p>Когда важно профессионально представить компанию, услуги и бренд в интернете.</p><ul><li>Индивидуальная структура и дизайн</li><li>Адаптация для телефона и компьютера</li><li>Формы заявок и контакты</li><li>Базовая SEO-подготовка</li></ul><a class="btn btn-outline" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Обсудить сайт <span class="arrow">↗</span></a></article>
+<article class="plan featured"><div class="plan-tag">02 / COMMERCE</div><h3>Каталог и продажи</h3><p>Для магазинов, брендов и компаний, которым нужны товары, заявки и онлайн-заказы.</p><ul><li>Категории и карточки товаров</li><li>Корзина или форма заказа</li><li>Управление каталогом по задаче</li><li>Доставка и платёжные интеграции при поддержке сервиса</li></ul><a class="btn" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Обсудить каталог <span class="arrow">↗</span></a></article>
+<article class="plan"><div class="plan-tag">03 / DIGITAL SYSTEM</div><h3>Автоматизация</h3><p>Когда бизнесу нужен не только сайт, но и связанные между собой цифровые процессы.</p><ul><li>Telegram-боты и Mini Apps</li><li>Админ-панели и личные кабинеты</li><li>Интеграции через API</li><li>QR/NFC и клиентские сценарии</li></ul><a class="btn btn-outline" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Обсудить систему <span class="arrow">↗</span></a></article>
+</div><p style="color:#738078;font-size:11px;margin:18px 0 0">Состав проекта, сроки и стоимость определяем после обсуждения задач, материалов и необходимых интеграций.</p>
+</div></section>
 
-<section class="section" id="faq">
-      <div class="container faq-grid">
-        <div><div class="section-kicker">FAQ</div><h2 class="section-title">Частые <span class="accent">вопросы.</span></h2><p class="section-copy">Коротко о том, как работает цифровая визитка SMART TAP.</p></div>
-        <div class="faq-list">
-          <details><summary>Нужно ли клиенту устанавливать приложение?</summary><p>Нет. Страница открывается в обычном браузере телефона. Для перехода можно использовать NFC или QR-код.</p></details>
-          <details><summary>Что делать, если на телефоне нет NFC?</summary><p>Можно отсканировать QR-код камерой. Он ведёт на тот же адрес цифровой страницы.</p></details>
-          <details><summary>Можно ли добавить несколько филиалов?</summary><p>Да. Для каждого филиала можно указать название, адрес, ссылку на карту, часы работы и отдельный телефон.</p></details>
-          <details><summary>Можно ли изменить данные после создания страницы?</summary><p>Да. Данные бренда редактируются в панели SMART TAP. Адрес страницы при этом остаётся прежним.</p></details>
-          <details><summary>Можно ли убрать логотип SMART TAP со страницы?</summary><p>Для этого предусмотрен формат White Label — он позволяет скрыть брендинг SMART TAP.</p></details>
-        </div>
-      </div>
-    </section>
+<section class="section founder-section" id="founder"><div class="container founder-grid">
+<div class="founder-card"><div class="founder-monogram">IK</div><div class="section-kicker">FOUNDER / SMART TAP</div><h2>Каримов Иззатулло</h2><p>Основатель SMART TAP</p><a href="https://smarttap.uz/founder/" class="founder-link">Профиль основателя <span class="arrow">↗</span></a></div>
+<div class="founder-copy"><div class="section-kicker">Кто стоит за проектом</div><h2 class="section-title">Технологии должны<br><span class="accent">помогать бизнесу расти.</span></h2>
+<p>Каримов Иззатулло — основатель SMART TAP, цифрового проекта из Ташкента, который разрабатывает сайты и цифровые инструменты для бизнеса.</p>
+<p>В основе подхода — не тиражирование одного шаблона. Каждый проект начинается с понимания ниши, продукта и пути клиента. На этой основе подбираются структура, дизайн, функции и интеграции.</p>
+<div class="founder-tags"><span>Web development</span><span>E-commerce</span><span>Telegram & Mini Apps</span><span>Automation</span><span>NFC / QR</span></div>
+<a class="btn btn-outline" href="https://smarttap.uz/founder/">Подробнее об основателе <span class="arrow">↗</span></a>
+</div></div></section>
 
-<section class="section contact-section" id="contacts">
-      <div class="container">
-        <div class="section-kicker">Связаться с SMART TAP</div>
-        <h2 class="section-title">Давайте создадим<br><span class="accent">вашу страницу.</span></h2>
-        <p class="section-copy">Напишите нам или позвоните — обсудим оформление, подключение и формат для вашего бизнеса.</p>
-        <div class="contact-grid">
-          <div class="contact-card primary-contact">
-            <div class="contact-label">Telegram · SMART TAP</div>
-            <h3>@SmartTap_uz</h3>
-            <p>Напишите напрямую, чтобы подключить бизнес, задать вопрос или обсудить индивидуальный дизайн цифровой страницы.</p>
-            <div class="contact-actions">
-              <a class="btn" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Написать в Telegram <span class="arrow">↗</span></a>
-              <a class="btn btn-outline" href="tel:+998941123433">Позвонить</a>
-            </div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-label">Ваш контакт</div>
-            <div class="contact-detail"><div><small>Телефон</small><strong>+998 94 112 34 33</strong></div><a href="tel:+998941123433">Позвонить ↗</a></div>
-            <div class="contact-detail"><div><small>Telegram</small><strong>@SmartTap_uz</strong></div><a href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Открыть ↗</a></div>
-          </div>
-        </div>
-      </div>
-    </section>
+<section class="section" id="faq"><div class="container faq-grid"><div><div class="section-kicker">FAQ</div><h2 class="section-title">Частые <span class="accent">вопросы.</span></h2><p class="section-copy">Коротко о разработке и цифровых решениях SMART TAP.</p></div>
+<div class="faq-list">
+<details><summary>Вы делаете только сайты?</summary><p>Нет. Мы также создаём интернет-каталоги, магазины, Telegram-боты, Mini Apps, QR/NFC-решения и интеграции. Состав зависит от задачи проекта.</p></details>
+<details><summary>Мой сайт будет похож на сайты других клиентов?</summary><p>Нет. Мы проектируем структуру, визуальный стиль и сценарии под конкретную нишу и бренд. Это не один шаблон, перекрашенный в разные цвета.</p></details>
+<details><summary>Делаете сайты для ювелирных магазинов и скупок золота?</summary><p>Да. Это могут быть каталоги украшений, формы консультации, страницы филиалов, калькуляторы и отображение закупочных курсов при подключении источника данных.</p></details>
+<details><summary>Можно ли связать сайт с Telegram, POS или CRM?</summary><p>Да, если нужная система предоставляет подходящий API или другой поддерживаемый способ интеграции. Возможности проверяем до начала разработки.</p></details>
+<details><summary>Можно ли управлять товарами и заявками самостоятельно?</summary><p>Для проекта можно предусмотреть админ-панель или интеграцию с существующей системой. Набор функций зависит от каталога и бизнес-процессов.</p></details>
+</div></div></section>
+
+<section class="section contact-section" id="contacts"><div class="container">
+<div class="section-kicker">Обсудим вашу задачу</div><h2 class="section-title">Расскажите о бизнесе.<br><span class="accent">Подберём цифровое решение.</span></h2>
+<p class="section-copy">Опишите, что хотите запустить или улучшить. Обсудим структуру, функциональность, интеграции и следующий шаг.</p>
+<div class="contact-grid">
+<div class="contact-card primary-contact"><div class="contact-label">Telegram · SMART TAP</div><h3>@SmartTap_uz</h3><p>Напишите, чтобы обсудить сайт, интернет-магазин, Telegram-бота, автоматизацию или индивидуальный цифровой проект.</p><div class="contact-actions"><a class="btn" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Обсудить проект <span class="arrow">↗</span></a><a class="btn btn-outline" href="tel:+998941123433">Позвонить</a></div></div>
+<div class="contact-card"><div class="contact-label">Контакты SMART TAP</div><div class="contact-detail"><div><small>Телефон</small><strong>+998 94 112 34 33</strong></div><a href="tel:+998941123433">Позвонить ↗</a></div><div class="contact-detail"><div><small>Telegram</small><strong>@SmartTap_uz</strong></div><a href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Открыть ↗</a></div></div>
+</div></div></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -476,23 +387,15 @@
      
     
 
-    <section class="final-cta">
-      <div class="container">
-        <div class="cta-card">
-          <div class="cta-copy"><div class="section-kicker">Готовы к одному касанию?</div><h2>Пусть клиенту будет<br><span class="accent">легко вас найти.</span></h2><p>Соберём контакты и филиалы вашего бизнеса в одной цифровой визитке.</p></div>
-          <div class="cta-action"><a class="btn" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Подключить SMART TAP <span class="arrow">↗</span></a></div>
-        </div>
-      </div>
-    </section>
+    <section class="final-cta"><div class="container"><div class="cta-card">
+<div class="cta-copy"><div class="section-kicker">Есть идея для бизнеса?</div><h2>Превратим задачу<br><span class="accent">в цифровой продукт.</span></h2><p>Сайт, каталог, продажи или автоматизация — начнём с вашей задачи и спроектируем решение под неё.</p></div>
+<div class="cta-action"><a class="btn" href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">Связаться с SMART TAP <span class="arrow">↗</span></a></div></div></div></section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <a class="brand" href="#"><span>SMART</span><span>TAP</span></a>
-      <div>© 2026 SMART TAP · Your Business. One Tap.</div>
-      <div class="footer-contact"><a href="tel:+998941123433">+998 94 112 34 33</a><a href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">@SmartTap_uz</a></div><div class="footer-links"><a href="#features">Возможности</a><a href="#projects">Проекты</a><a href="#plans">Решения</a><a href="/admin">Админ-панель</a></div>
-    </div>
-  </footer>
+  <footer><div class="container footer-inner"><a class="brand" href="/"><span>SMART</span><span>TAP</span></a><div>© 2026 SMART TAP · Digital solutions for business.</div>
+<div class="footer-contact"><a href="tel:+998941123433">+998 94 112 34 33</a><a href="https://t.me/SmartTap_uz" target="_blank" rel="noopener">@SmartTap_uz</a></div>
+<div class="footer-links"><a href="#features">Услуги</a><a href="#projects">Портфолио</a><a href="#founder">Основатель</a><a href="/founder/">Профиль</a><a href="/admin">Админ-панель</a></div>
+</div></footer>
 
 <script>
 (function(){
@@ -534,7 +437,9 @@
       "Связаться с SMART TAP":"SMART TAP bilan bog‘laning","Давайте создадим":"Raqamli sahifangizni","вашу страницу.":"birgalikda yaratamiz.","Напишите нам или позвоните — обсудим оформление, подключение и формат для вашего бизнеса.":"Bizga yozing yoki qo‘ng‘iroq qiling — sahifa dizayni, xizmatni ulash va biznesingizga mos tarifni muhokama qilamiz.","Ваш контакт":"Aloqa ma’lumotlari","Телефон":"Telefon","Открыть ↗":"Ochish ↗","Напишите напрямую, чтобы подключить бизнес, задать вопрос или обсудить индивидуальный дизайн цифровой страницы.":"Xizmatni ulash, savollaringizni berish yoki raqamli sahifangizning individual dizaynini muhokama qilish uchun bizga yozing.","Готовы к одному касанию?":"Birgina tegish bilan boshlashga tayyormisiz?","Пусть клиенту будет":"Mijozlaringiz sizni","легко вас найти.":"oson topishsin.","Соберём контакты и филиалы вашего бизнеса в одной цифровой визитке.":"Biznesingizning aloqa ma’lumotlari va filiallarini bitta raqamli vizitkada jamlaymiz.","Подключить SMART TAP":"SMART TAP xizmatiga ulanish","Возможности":"Imkoniyatlar","Проекты":"Loyihalar","Решения":"Yechimlar"
     }
   };
-  const original = new Map();
+  const extraTranslations={en:{"Форматы":"Formats","Отрасли":"Industries","Основатель":"Founder","Обсудить проект":"Discuss your project","Создаём цифровые":"We build digital","решения для бизнеса.":"solutions for business.","SMART TAP проектирует и запускает сайты, интернет-магазины, каталоги, Telegram-боты и Mini Apps. Для каждой ниши — собственная структура, визуальный стиль и функциональность, а не один шаблон в разных цветах.":"SMART TAP designs and launches websites, online stores, catalogs, Telegram bots and Mini Apps. Every industry gets its own structure, visual language and functionality — not the same template in different colours.","Смотреть проекты":"View projects","Дизайн под нишу":"Design for your industry","От идеи до запуска":"From idea to launch","Ташкент · Узбекистан":"Tashkent · Uzbekistan","Что мы создаём":"What we build","Не перекрашиваем шаблоны.":"We don't recolour templates.","Проектируем под бизнес.":"We design for your business.","Сайты с индивидуальным дизайном":"Custom-designed websites","Лендинги и корпоративные сайты с собственной структурой, визуальным языком, анимацией и логикой под конкретный бренд.":"Landing pages and business websites with a unique structure, visual style, motion and brand-specific user flow.","Каталоги и интернет-магазины":"Catalogs and online stores","Карточки товаров, категории, фильтры, корзина, заявки, доставка и удобное управление каталогом.":"Product pages, categories, filters, carts, enquiries, delivery and practical catalog management.","Ювелирные магазины":"Jewelry stores","Премиальные витрины украшений, характеристики изделий, коллекции, консультации и онлайн-заказы.":"Premium jewelry showcases, product details, collections, consultations and online orders.","Скупки золота":"Gold-buying businesses","Сайты с филиалами, формами оценки, калькуляторами и отображением актуальных закупочных курсов при подключении источника данных.":"Websites with locations, appraisal forms, calculators and current buying rates when a live data source is connected.","Telegram-боты и Mini Apps":"Telegram bots and Mini Apps","Приём заказов, запись, личные кабинеты, программы лояльности, уведомления и внутренние панели.":"Orders, bookings, customer accounts, loyalty programs, notifications and internal dashboards.","Автоматизация и интеграции":"Automation and integrations","Связь сайта с POS, CRM, оплатой и другими системами через доступные API и поддерживаемые интеграции.":"Connect websites to POS, CRM, payment and other systems through available APIs and supported integrations.","QR, NFC и digital-профили":"QR, NFC and digital profiles","Цифровые страницы брендов, QR-коды и NFC-носители, которые помогают клиенту быстро связаться с компанией.":"Digital brand pages, QR codes and NFC touchpoints that help customers connect with a business quickly.","Отраслевые решения":"Industry-specific solutions","Понимаем специфику":"We understand the needs","разных бизнесов.":"of different businesses.","Сценарий сайта для ювелирного бренда отличается от сайта скупки золота или цветочного магазина. Мы учитываем это с самого начала.":"A jewelry brand, a gold buyer and a florist need different digital journeys. We account for those differences from the start.","Ювелирные магазины и бренды":"Jewelry stores and brands","Коллекции, карточки украшений, консультации и онлайн-заказы.":"Collections, jewelry product pages, consultations and online orders.","Скупки золота и оценка":"Gold buying and appraisal","Курсы, калькуляторы, филиалы, заявки и быстрый контакт.":"Rates, calculators, locations, enquiries and quick contact.","Магазины и сети":"Retail stores and chains","Каталоги товаров, несколько филиалов и единая система заказов.":"Product catalogs, multiple locations and a unified order flow.","Цветы, подарки и кондитерские":"Flowers, gifts and confectionery","Визуальные каталоги, наборы, персонализация и доставка.":"Visual catalogs, gift sets, personalization and delivery.","От задачи до работающего продукта":"From business need to working product","Три этапа.":"Three stages.","Один продуманный результат.":"One considered result.","Не начинаем с выбора готового шаблона. Сначала понимаем, как устроен ваш бизнес и что должен делать цифровой продукт.":"We don't start by picking a ready-made template. First we learn how your business works and what the digital product needs to do.","Погружаемся в задачу":"Understand the brief","Изучаем нишу, продукт, аудиторию, конкурентов и путь клиента от первого интереса до покупки.":"We study the industry, product, audience, competitors and customer journey from first interest to purchase.","Проектируем решение":"Design the solution","Определяем структуру, уникальный визуальный стиль, функции и нужные интеграции.":"We define the structure, visual identity, features and integrations the project needs.","Разрабатываем и запускаем":"Build and launch","Собираем продукт, проверяем на устройствах, подключаем сервисы и готовим к реальной работе.":"We build the product, test it across devices, connect services and prepare it for real-world use.","После запуска — тоже рядом":"Support beyond launch","Цифровой продукт":"A digital product","должен работать.":"must work.","Управление содержимым":"Content management","Обновление товаров, фотографий, цен, текстов и контактов через панель управления, если она нужна проекту.":"Update products, photos, prices, text and contact details through a dashboard when the project requires one.","Заявки и клиентские сценарии":"Enquiries and customer journeys","Формы, корзина, уведомления, Telegram и другие действия, которые нужны бизнесу.":"Forms, carts, notifications, Telegram and the actions your business needs.","Интеграции и развитие":"Integrations and growth","Подключение POS, CRM и внешних API при наличии доступа и технической поддержки со стороны сервиса.":"Connect POS, CRM and external APIs where access and provider support are available.","Обсудить функциональность":"Discuss functionality","Форматы сотрудничества":"Ways to work together","Выбираем не шаблон,":"We choose the outcome,","а нужный результат.":"not a template.","Сайт для бизнеса":"Business website","Когда важно профессионально представить компанию, услуги и бренд в интернете.":"For businesses that need a professional online presence for their company, services and brand.","Каталог и продажи":"Catalog and sales","Для магазинов, брендов и компаний, которым нужны товары, заявки и онлайн-заказы.":"For shops, brands and companies that need product listings, enquiries and online orders.","Автоматизация":"Automation","Когда бизнесу нужен не только сайт, но и связанные между собой цифровые процессы.":"For businesses that need connected digital workflows, not just a website.","Индивидуальная структура и дизайн":"Custom structure and design","Адаптация для телефона и компьютера":"Mobile and desktop responsive","Формы заявок и контакты":"Enquiry forms and contact details","Базовая SEO-подготовка":"SEO-ready foundations","Обсудить сайт":"Discuss a website","Категории и карточки товаров":"Categories and product pages","Корзина или форма заказа":"Cart or order form","Управление каталогом по задаче":"Catalog management as needed","Доставка и платёжные интеграции при поддержке сервиса":"Delivery and payment integrations where supported","Обсудить каталог":"Discuss a catalog","Админ-панели и личные кабинеты":"Admin panels and customer accounts","Интеграции через API":"API integrations","QR/NFC и клиентские сценарии":"QR/NFC and customer journeys","Обсудить систему":"Discuss a system","Состав проекта, сроки и стоимость определяем после обсуждения задач, материалов и необходимых интеграций.":"Project scope, timeline and pricing are set after reviewing your goals, materials and required integrations.","Портфолио SMART TAP":"SMART TAP portfolio","Разные ниши.":"Different industries.","Разные цифровые решения.":"Different digital solutions.","В проектах меняются не только цвета: мы адаптируем структуру, подачу и функциональность под конкретный бизнес.":"Projects differ in more than colour: we tailor structure, presentation and functionality to each business.","Открыть сайт ↗":"Open website ↗","Цветочный магазин · каталог и контакты":"Flower shop · catalog and contact details","Цветочный бренд · сайт и контакты":"Floral brand · website and contact details","Подарочные наборы Kinder · каталог, цены и персонализация":"Kinder gift sets · catalog, prices and personalization","Ювелирный бренд · премиальный каталог украшений":"Jewelry brand · premium product catalog","Ювелирная витрина · золото и рассрочка":"Jewelry showcase · gold and installment plans","Откройте сайт в отдельной вкладке, если встроенный просмотр ограничен настройками самого проекта или браузера.":"Open a project in a new tab if its own settings or the browser restrict embedded previews.","Кто стоит за проектом":"The person behind the project","Технологии должны":"Technology should","помогать бизнесу расти.":"help businesses grow.","Каримов Иззатулло — основатель SMART TAP, цифрового проекта из Ташкента, который разрабатывает сайты и цифровые инструменты для бизнеса.":"Karimov Izzatullo is the founder of SMART TAP, a Tashkent-based digital venture building websites and digital tools for businesses.","В основе подхода — не тиражирование одного шаблона. Каждый проект начинается с понимания ниши, продукта и пути клиента. На этой основе подбираются структура, дизайн, функции и интеграции.":"The approach is not to replicate one template. Every project starts with understanding the industry, product and customer journey. Structure, design, features and integrations follow from that understanding.","Подробнее об основателе":"About the founder","Профиль основателя":"Founder profile","Коротко о разработке и цифровых решениях SMART TAP.":"Answers about SMART TAP development and digital solutions.","Вы делаете только сайты?":"Do you only build websites?","Нет. Мы также создаём интернет-каталоги, магазины, Telegram-боты, Mini Apps, QR/NFC-решения и интеграции. Состав зависит от задачи проекта.":"No. We also build online catalogs, stores, Telegram bots, Mini Apps, QR/NFC solutions and integrations. The scope depends on the project.","Мой сайт будет похож на сайты других клиентов?":"Will my website look like other clients' websites?","Нет. Мы проектируем структуру, визуальный стиль и сценарии под конкретную нишу и бренд. Это не один шаблон, перекрашенный в разные цвета.":"No. We design the structure, visual style and customer journeys for each industry and brand. It is not one template recoloured in different ways.","Делаете сайты для ювелирных магазинов и скупок золота?":"Do you build websites for jewelry stores and gold buyers?","Да. Это могут быть каталоги украшений, формы консультации, страницы филиалов, калькуляторы и отображение закупочных курсов при подключении источника данных.":"Yes. These can include jewelry catalogs, consultation forms, branch pages, calculators and buying rates when a data source is connected.","Можно ли связать сайт с Telegram, POS или CRM?":"Can a website connect to Telegram, POS or CRM?","Да, если нужная система предоставляет подходящий API или другой поддерживаемый способ интеграции. Возможности проверяем до начала разработки.":"Yes, when the required system offers a suitable API or another supported integration method. We check feasibility before development begins.","Можно ли управлять товарами и заявками самостоятельно?":"Can I manage products and enquiries myself?","Для проекта можно предусмотреть админ-панель или интеграцию с существующей системой. Набор функций зависит от каталога и бизнес-процессов.":"A project can include an admin panel or integration with an existing system. The features depend on the catalog and business workflows.","Обсудим вашу задачу":"Let's discuss your project","Расскажите о бизнесе.":"Tell us about your business.","Подберём цифровое решение.":"We'll shape the right digital solution.","Опишите, что хотите запустить или улучшить. Обсудим структуру, функциональность, интеграции и следующий шаг.":"Tell us what you want to launch or improve. We'll discuss structure, functionality, integrations and the next step.","Есть идея для бизнеса?":"Have a business idea?","Превратим задачу":"Let's turn your brief","в цифровой продукт.":"into a digital product.","Сайт, каталог, продажи или автоматизация — начнём с вашей задачи и спроектируем решение под неё.":"A website, catalog, sales or automation — we'll start with your needs and design the right solution."},uz:{"Форматы":"Formatlar","Отрасли":"Soha va yo‘nalishlar","Основатель":"Asoschi","Обсудить проект":"Loyihani muhokama qilish","Создаём цифровые":"Biz raqamli","решения для бизнеса.":"biznes yechimlarini yaratamiz.","SMART TAP проектирует и запускает сайты, интернет-магазины, каталоги, Telegram-боты и Mini Apps. Для каждой ниши — собственная структура, визуальный стиль и функциональность, а не один шаблон в разных цветах.":"SMART TAP saytlar, internet-do‘konlar, kataloglar, Telegram-botlar va Mini Apps ishlab chiqadi. Har bir soha uchun alohida tuzilma, vizual uslub va funksiyalar yaratiladi — turli rangdagi bitta shablon emas.","Смотреть проекты":"Loyihalarni ko‘rish","Дизайн под нишу":"Sohaga mos dizayn","От идеи до запуска":"G‘oyadan ishga tushirishgacha","Ташкент · Узбекистан":"Toshkent · O‘zbekiston","Что мы создаём":"Biz nimalar yaratamiz","Не перекрашиваем шаблоны.":"Shablonlarni shunchaki bo‘yab bermaymiz.","Проектируем под бизнес.":"Biznesingizga mos loyihalaymiz.","Сайты с индивидуальным дизайном":"Individual dizayndagi saytlar","Каталоги и интернет-магазины":"Kataloglar va internet-do‘konlar","Ювелирные магазины":"Zargarlik do‘konlari","Скупки золота":"Oltin sotib olish shoxobchalari","Telegram-боты и Mini Apps":"Telegram-botlar va Mini Apps","Автоматизация и интеграции":"Avtomatlashtirish va integratsiyalar","QR, NFC и digital-профили":"QR, NFC va raqamli profillar","Отраслевые решения":"Sohaga mos yechimlar","Понимаем специфику":"Biz biznes xususiyatlarini","разных бизнесов.":"tushunamiz.","Ювелирные магазины и бренды":"Zargarlik do‘konlari va brendlar","Скупки золота и оценка":"Oltin xaridi va baholash","Магазины и сети":"Do‘konlar va tarmoqlar","Цветы, подарки и кондитерские":"Gullar, sovg‘alar va qandolatchilik","От задачи до работающего продукта":"Vazifadan ishlaydigan mahsulotgacha","Погружаемся в задачу":"Vazifani chuqur o‘rganamiz","Проектируем решение":"Yechimni loyihalaymiz","Разрабатываем и запускаем":"Ishlab chiqamiz va ishga tushiramiz","После запуска — тоже рядом":"Ishga tushgandan keyin ham yoningizdamiz","Цифровой продукт":"Raqamli mahsulot","должен работать.":"ishlashi kerak.","Управление содержимым":"Kontentni boshqarish","Заявки и клиентские сценарии":"Arizalar va mijoz ssenariylari","Интеграции и развитие":"Integratsiyalar va rivojlantirish","Форматы сотрудничества":"Hamkorlik formatlari","Выбираем не шаблон,":"Shablonni emas,","а нужный результат.":"kerakli natijani tanlaymiz.","Сайт для бизнеса":"Biznes sayti","Каталог и продажи":"Katalog va savdo","Автоматизация":"Avtomatlashtirish","Обсудить сайт":"Saytni muhokama qilish","Обсудить каталог":"Katalogni muhokama qilish","Обсудить систему":"Tizimni muhokama qilish","Портфолио SMART TAP":"SMART TAP portfeli","Разные ниши.":"Turli sohalar.","Разные цифровые решения.":"Turli raqamli yechimlar.","Открыть сайт ↗":"Saytni ochish ↗","Цветочный магазин · каталог и контакты":"Gul do‘koni · katalog va kontaktlar","Цветочный бренд · сайт и контакты":"Gul brendi · sayt va kontaktlar","Подарочные наборы Kinder · каталог, цены и персонализация":"Kinder sovg‘a to‘plamlari · katalog, narxlar va shaxsiylashtirish","Ювелирный бренд · премиальный каталог украшений":"Zargarlik brendi · premium taqinchoqlar katalogi","Ювелирная витрина · золото и рассрочка":"Zargarlik vitrinası · oltin va muddatli to‘lov","Кто стоит за проектом":"Loyiha ortida kim turibdi","Технологии должны":"Texnologiyalar","помогать бизнесу расти.":"biznes rivojiga yordam berishi kerak.","Подробнее об основателе":"Asoschi haqida batafsil","Профиль основателя":"Asoschi profili","Коротко о разработке и цифровых решениях SMART TAP.":"SMART TAP ishlab chiqish xizmatlari va raqamli yechimlari haqida qisqa javoblar.","Вы делаете только сайты?":"Faqat saytlar ishlab chiqasizmi?","Мой сайт будет похож на сайты других клиентов?":"Saytim boshqa mijozlar saytlariga o‘xshaydimi?","Делаете сайты для ювелирных магазинов и скупок золота?":"Zargarlik do‘konlari va oltin xaridi shoxobchalari uchun sayt qilasizmi?","Можно ли связать сайт с Telegram, POS или CRM?":"Saytni Telegram, POS yoki CRM bilan bog‘lash mumkinmi?","Можно ли управлять товарами и заявками самостоятельно?":"Mahsulotlar va arizalarni mustaqil boshqarish mumkinmi?","Обсудим вашу задачу":"Vazifangizni muhokama qilamiz","Расскажите о бизнесе.":"Biznesingiz haqida ayting.","Подберём цифровое решение.":"Raqamli yechimni tanlaymiz.","Есть идея для бизнеса?":"Biznes uchun g‘oyangiz bormi?","Превратим задачу":"Vazifangizni","в цифровой продукт.":"raqamli mahsulotga aylantiramiz."}};
+Object.assign(translations.en,extraTranslations.en);Object.assign(translations.uz,extraTranslations.uz);
+const original = new Map();
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   let node;
   while((node=walker.nextNode())){
@@ -550,7 +455,7 @@
       if(translated) node.nodeValue=node.nodeValue.replace(entry.key,translated);
     });
     document.documentElement.lang=lang;
-    document.title=lang==="ru"?"SMART TAP — Ваш бизнес. В одном касании.":lang==="en"?"SMART TAP — Your Business. One Tap.":"SMART TAP — Biznesingiz. Bir tegish bilan.";
+    document.title=lang==="ru"?"SMART TAP — Разработка сайтов и цифровых решений для бизнеса":lang==="en"?"SMART TAP — Websites and Digital Solutions for Business":"SMART TAP — Biznes uchun saytlar va raqamli yechimlar";
     try{localStorage.setItem("smarttap-language",lang)}catch(e){}
   }
   const select=document.getElementById("siteLanguage");
