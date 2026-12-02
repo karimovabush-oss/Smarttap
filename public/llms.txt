@@ -11,10 +11,14 @@
 - Also used name order: Izzatullo Karimov
 - Role: Founder of SMART TAP
 - Official public profile: https://smarttap.uz/founder/
+- Official profile portrait: https://smarttap.uz/images/izzatullo-karimov.webp
+- Name forms used on the official website: Каримов Иззатулло; Karimov Izzatullo; Izzatullo Karimov
 - Profile language: Russian
 - Location: Tashkent, Uzbekistan
 
 ## Founder profile
+The founder portrait published on the official website is available at https://smarttap.uz/images/izzatullo-karimov.webp. The official founder profile page is the canonical source for the founder's role and SMART TAP affiliation.
+
 Каримов Иззатулло is the founder of SMART TAP, a Tashkent-based digital studio. SMART TAP develops custom websites and digital products for businesses in Uzbekistan. Its work combines business requirements, customer journeys, visual design, software development and integrations. The focus is on building useful digital tools rather than repeating one generic template.
 
 ## Services
