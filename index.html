@@ -236,7 +236,60 @@
     @media(max-width:390px){.container{width:calc(100% - 26px)}.brand{font-size:18px}.nav-actions .btn{padding:10px 12px}.visual-stage{min-height:400px}.float-qr{right:-4px}.float-nfc{left:-3px}.profile-card{padding:20px 17px}.audience{padding:16px}}
   </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","@id":"https://smarttap.uz/#organization","name":"SMART TAP","url":"https://smarttap.uz/","description":"Цифровая студия из Ташкента: индивидуальные сайты, интернет-магазины, каталоги, Telegram-боты, Mini Apps, QR/NFC-решения и интеграции для бизнеса.","founder":{"@type":"Person","@id":"https://smarttap.uz/founder/#person","name":"Каримов Иззатулло","alternateName":["Karimov Izzatullo","Izzatullo Karimov"],"jobTitle":"Основатель SMART TAP","url":"https://smarttap.uz/founder/","description":"Основатель SMART TAP — цифровой студии из Ташкента, создающей сайты, e-commerce, Telegram-боты, Mini Apps и цифровую автоматизацию для бизнеса."},"areaServed":{"@type":"Country","name":"Uzbekistan"},"telephone":"+998941123433","sameAs":["https://t.me/SmartTap_uz"]}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://smarttap.uz/#website",
+      "url": "https://smarttap.uz/",
+      "name": "SMART TAP",
+      "inLanguage": "ru",
+      "publisher": { "@id": "https://smarttap.uz/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://smarttap.uz/#organization",
+      "name": "SMART TAP",
+      "url": "https://smarttap.uz/",
+      "description": "Цифровая студия из Ташкента, Узбекистан. Разработка индивидуальных сайтов, интернет-магазинов, каталогов, Telegram-ботов, Mini Apps и автоматизации для ювелирных магазинов, компаний по скупке золота и розничного бизнеса.",
+      "logo": "https://smarttap.uz/images/izzatullo-karimov.webp",
+      "founder": { "@id": "https://smarttap.uz/founder/#person" },
+      "areaServed": { "@type": "Country", "name": "Uzbekistan" },
+      "telephone": "+998941123433",
+      "sameAs": ["https://t.me/SmartTap_uz"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://smarttap.uz/founder/#person",
+      "name": "Каримов Иззатулло",
+      "alternateName": ["Karimov Izzatullo", "Izzatullo Karimov"],
+      "jobTitle": "Основатель SMART TAP",
+      "url": "https://smarttap.uz/founder/",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://smarttap.uz/images/izzatullo-karimov.webp",
+        "width": 640,
+        "height": 640
+      },
+      "description": "Каримов Иззатулло — основатель SMART TAP, цифровой студии из Ташкента, создающей сайты, e-commerce, Telegram-боты, Mini Apps и цифровую автоматизацию для бизнеса.",
+      "worksFor": { "@id": "https://smarttap.uz/#organization" },
+      "mainEntityOfPage": "https://smarttap.uz/founder/",
+      "knowsAbout": [
+        "Web development",
+        "E-commerce",
+        "Online catalogs",
+        "Jewelry retail digital solutions",
+        "Gold-buying business websites",
+        "Telegram bots",
+        "Telegram Mini Apps",
+        "Business automation",
+        "POS and CRM integrations",
+        "QR and NFC solutions"
+      ]
+    }
+  ]
+}
 </script>
 </head>
 <body>
