@@ -612,8 +612,8 @@ const pageTitles = {
   uz: "SMART TAP — Saytlar, Telegram-botlar va biznes uchun raqamli yechimlar"
 };
 function setLanguage(lang) {
-  const activeLang = Object.prototype.hasOwnProperty.call(translations, lang) ? lang : "ru";
-  const dict = translations[activeLang];
+  const activeLang = ["ru", "en", "uz"].includes(lang) ? lang : "ru";
+  const dict = translations[activeLang] || {};
   original.forEach((entry, textNode) => {
     if (!textNode.isConnected) return;
     const leadingLength = entry.raw.length - entry.raw.trimStart().length;
@@ -631,7 +631,7 @@ function setLanguage(lang) {
 function readSavedLanguage() {
   try {
     const saved = localStorage.getItem("smarttap-language");
-    return saved && Object.prototype.hasOwnProperty.call(translations, saved) ? saved : "ru";
+    return saved && ["ru", "en", "uz"].includes(saved) ? saved : "ru";
   } catch (error) {
     return "ru";
   }
