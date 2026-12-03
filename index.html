@@ -616,8 +616,10 @@ function setLanguage(lang) {
   const dict = translations[activeLang];
   original.forEach((entry, textNode) => {
     if (!textNode.isConnected) return;
-    const leading = (entry.raw.match(/^\\s*/) || [""])[0];
-    const trailing = (entry.raw.match(/\\s*$/) || [""])[0];
+    const leadingLength = entry.raw.length - entry.raw.trimStart().length;
+    const trailingLength = entry.raw.length - entry.raw.trimEnd().length;
+    const leading = entry.raw.slice(0, leadingLength);
+    const trailing = trailingLength ? entry.raw.slice(entry.raw.length - trailingLength) : "";
     const translated = dict[entry.key];
     textNode.nodeValue = translated ? leading + translated + trailing : entry.raw;
   });
@@ -639,7 +641,8 @@ if (select) {
   select.addEventListener("input", () => setLanguage(select.value));
   setLanguage(readSavedLanguage());
 }
-
+})();
+</script>
 
 </body>
 </html>
