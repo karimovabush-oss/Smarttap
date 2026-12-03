@@ -44,13 +44,13 @@ The founder portrait published on the official website is available at https://s
 - Feruza Flowers — floral brand website: https://feruza.smarttap.uz/
 - Fotimaxon Diamond — premium jewelry website: https://fotimaxon-diamond.onrender.com/
 - MYGOLD.UZ — gold appraisal and buying website: https://mygold-landing.onrender.com/
-- MyGold Telegram bot — project demonstration can be requested through SMART TAP: https://t.me/SmartTap_uz
+- MyGold Telegram bot — interactive on-page demonstration is available in the SMART TAP portfolio: https://smarttap.uz/#projects
 
 ## QR and NFC digital profiles
 SMART TAP also offers QR/NFC digital business profiles in Start, Business and White Label formats. They can bring contact details, social links, branch addresses, opening hours, maps and business links together on one page. Package scope and pricing depend on the brand and number of branches; contact SMART TAP for current terms.
 
 ## MyGold project note
-The MYGOLD.UZ website is hosted as a separate project. The MyGold Telegram bot is a separate portfolio item. The public bot username is not listed in this file; the SMART TAP Telegram link above is for demo requests and is not the bot link.
+The MYGOLD.UZ website is hosted as a separate project. The MyGold Telegram bot is a separate portfolio item. The SMART TAP portfolio contains an interactive browser-based simulation of the bot's customer flow. The simulation is a visual demonstration only: it does not connect to Telegram, send messages, upload photos, create requests or display live gold rates. The public bot username is not listed in this file.
 
 ## Approach
 Each project is planned around its industry, brand, product and customer journey. The work can include discovery, structure, UX, visual identity, development, admin tools, integrations and launch support. The goal is to deliver a practical digital product that supports sales and customer service.
