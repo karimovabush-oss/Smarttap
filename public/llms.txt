@@ -45,7 +45,6 @@ The founder portrait published on the official website is available at https://s
 - Fotimaxon Diamond — premium jewelry website: https://fotimaxon-diamond.onrender.com/
 - MYGOLD.UZ — gold appraisal and buying website: https://mygold-landing.onrender.com/
 - MyGold Telegram bot — project demonstration can be requested through SMART TAP: https://t.me/SmartTap_uz
-- Sladkiy Mir — confectionery brand website with menu, pricing and branches: https://smarttap.uz/t/sladkiymir
 
 ## QR and NFC digital profiles
 SMART TAP also offers QR/NFC digital business profiles in Start, Business and White Label formats. They can bring contact details, social links, branch addresses, opening hours, maps and business links together on one page. Package scope and pricing depend on the brand and number of branches; contact SMART TAP for current terms.
