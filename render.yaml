@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: smart-tap-static
+    runtime: static
+    buildCommand: mkdir -p dist && cp index.html dist/index.html && cp -R public/. dist/
+    staticPublishPath: dist
+    autoDeployTrigger: commit
+    routes:
+      - type: rewrite
+        source: /api/*
+        destination: https://smart-tap-zhiz.onrender.com/api/*
+      - type: rewrite
+        source: /t/*
+        destination: https://smart-tap-zhiz.onrender.com/t/*
+      - type: rewrite
+        source: /admin
+        destination: https://smart-tap-zhiz.onrender.com/admin
+      - type: rewrite
+        source: /kinderchi
+        destination: /kinderchi.html
+      - type: rewrite
+        source: /kinderchi/
+        destination: /kinderchi.html
