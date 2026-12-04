@@ -43,14 +43,20 @@ The founder portrait published on the official website is available at https://s
 - Flora Shop — floral store website: https://flora.smarttap.uz/
 - Feruza Flowers — floral brand website: https://feruza.smarttap.uz/
 - Fotimaxon Diamond — premium jewelry website: https://fotimaxon-diamond.onrender.com/
-- MYGOLD.UZ — gold appraisal and buying website: https://mygold-landing.onrender.com/
+- MYGOLD.UZ — gold appraisal and buying website: https://mygoldgroup.uz/
+- MYGOLD 2 — alternate gold appraisal and buying website: https://mygoldgroup.uz/mygold-2/
+- MYGOLD 3 — alternate gold appraisal and buying website: https://mygoldgroup.uz/mygold-3/
+- MYGOLD 4 — alternate gold appraisal and buying website: https://mygoldgroup.uz/mygold-4/
+- HAS ALTIN 1 — gold appraisal and buying branch website: https://mygoldgroup.uz/has-altin-1/
+- HAS ALTIN 2 — gold appraisal and buying branch website: https://mygoldgroup.uz/has-altin-2/
+- MYGOLD Gold Price Board — gold rates by fineness: https://mygoldgroup.uz/rates/
 - MyGold Telegram bot — interactive on-page demonstration is available in the SMART TAP portfolio: https://smarttap.uz/#projects
 
 ## QR and NFC digital profiles
 SMART TAP also offers QR/NFC digital business profiles in Start, Business and White Label formats. They can bring contact details, social links, branch addresses, opening hours, maps and business links together on one page. Package scope and pricing depend on the brand and number of branches; contact SMART TAP for current terms.
 
 ## MyGold project note
-The MYGOLD.UZ website is hosted as a separate project. The MyGold Telegram bot is a separate portfolio item. The SMART TAP portfolio contains an interactive browser-based simulation of the bot's customer flow. The simulation is a visual demonstration only: it does not connect to Telegram, send messages, upload photos, create requests or display live gold rates. The public bot username is not listed in this file.
+The MYGOLD.UZ main website, MYGOLD 2/3/4 variants, HAS ALTIN 1 and HAS ALTIN 2 branch pages, and the separate MyGold Gold Price Board are published under mygoldgroup.uz and embedded as individual previews in the SMART TAP portfolio. The MyGold Telegram bot is a separate portfolio item. The SMART TAP portfolio contains an interactive browser-based simulation of the bot's customer flow. The simulation is a visual demonstration only: it does not connect to Telegram, send messages, upload photos, create requests or display live gold rates. The public bot username is not listed in this file.
 
 ## Approach
 Each project is planned around its industry, brand, product and customer journey. The work can include discovery, structure, UX, visual identity, development, admin tools, integrations and launch support. The goal is to deliver a practical digital product that supports sales and customer service.
