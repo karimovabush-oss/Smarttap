@@ -533,18 +533,25 @@ app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
 
-(async () => {
-  if (pool) {
-    try {
-      await pool.query(fs.readFileSync(path.join(__dirname, 'schema.sql'), 'utf8'));
-      await pool.query('ALTER TABLE clients ADD COLUMN IF NOT EXISTS white_label BOOLEAN NOT NULL DEFAULT FALSE');
-      await pool.query("ALTER TABLE clients ADD COLUMN IF NOT EXISTS business_type VARCHAR(40) NOT NULL DEFAULT 'services'");
-      await pool.query("ALTER TABLE clients ADD COLUMN IF NOT EXISTS phone_numbers JSONB NOT NULL DEFAULT '[]'::jsonb");
-      await pool.query("ALTER TABLE clients ADD COLUMN IF NOT EXISTS branches JSONB NOT NULL DEFAULT '[]'::jsonb");
-      console.log('Database schema ready');
-    } catch (error) {
-      console.error('DB init:', error);
-    }
+// Bind the HTTP port immediately so Render can detect the service even if
+// the database is slow to connect during startup. Database setup runs after
+// the web server is already accepting requests.
+app.listen(PORT, '0.0.0.0', () => {
+  console.log('SMART TAP listening on ' + PORT);
+});
+
+async function initializeDatabase() {
+  if (!pool) return;
+  try {
+    await pool.query(fs.readFileSync(path.join(__dirname, 'schema.sql'), 'utf8'));
+    await pool.query('ALTER TABLE clients ADD COLUMN IF NOT EXISTS white_label BOOLEAN NOT NULL DEFAULT FALSE');
+    await pool.query("ALTER TABLE clients ADD COLUMN IF NOT EXISTS business_type VARCHAR(40) NOT NULL DEFAULT 'services'");
+    await pool.query("ALTER TABLE clients ADD COLUMN IF NOT EXISTS phone_numbers JSONB NOT NULL DEFAULT '[]'::jsonb");
+    await pool.query("ALTER TABLE clients ADD COLUMN IF NOT EXISTS branches JSONB NOT NULL DEFAULT '[]'::jsonb");
+    console.log('Database schema ready');
+  } catch (error) {
+    console.error('DB init:', error);
   }
-  app.listen(PORT, '0.0.0.0', () => console.log('SMART TAP listening on ' + PORT));
-})();
+}
+
+initializeDatabase();
